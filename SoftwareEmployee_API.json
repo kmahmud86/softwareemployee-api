@@ -1,0 +1,104 @@
+{
+	"employees": [
+		{
+			"employeeId": "E001",
+			"name": "Alice Johnson",
+			"role": "Software Engineer",
+			"department": "Development",
+			"baseSalary": 85000,
+			"bonus": 5000,
+			"location": "Austin, TX",
+			"employmentType": "Full-Time"
+		},
+		{
+			"employeeId": "E002",
+			"name": "Brian Smith",
+			"role": "QA Analyst",
+			"department": "Quality Assurance",
+			"baseSalary": 72000,
+			"bonus": 3000,
+			"location": "Dallas, TX",
+			"employmentType": "Full-Time"
+		},
+		{
+			"employeeId": "E003",
+			"name": "Catherine Lee",
+			"role": "Automation Engineer",
+			"department": "RPA",
+			"baseSalary": 95000,
+			"bonus": 8000,
+			"location": "Remote",
+			"employmentType": "Full-Time"
+		},
+		{
+			"employeeId": "E004",
+			"name": "David Brown",
+			"role": "Business Analyst",
+			"department": "RPA",
+			"baseSalary": 88000,
+			"bonus": 4000,
+			"location": "Houston, TX",
+			"employmentType": "Contract"
+		},
+		{
+			"employeeId": "E005",
+			"name": "Emma Davis",
+			"role": "DevOps Engineer",
+			"department": "Infrastructure",
+			"baseSalary": 102000,
+			"bonus": 7000,
+			"location": "Chicago, IL",
+			"employmentType": "Full-Time"
+		},
+		{
+			"employeeId": "E006",
+			"name": "Frank White",
+			"role": "UI/UX Designer",
+			"department": "Design",
+			"baseSalary": 76000,
+			"bonus": 3500,
+			"location": "New York, NY",
+			"employmentType": "Full-Time"
+		},
+		{
+			"employeeId": "E007",
+			"name": "Grace Kim",
+			"role": "Project Manager",
+			"department": "PMO",
+			"baseSalary": 110000,
+			"bonus": 12000,
+			"location": "Remote",
+			"employmentType": "Full-Time"
+		},
+		{
+			"employeeId": "E008",
+			"name": "Henry Wilson",
+			"role": "Database Administrator",
+			"department": "Infrastructure",
+			"baseSalary": 90000,
+			"bonus": 4000,
+			"location": "Atlanta, GA",
+			"employmentType": "Full-Time"
+		},
+		{
+			"employeeId": "E009",
+			"name": "Ivy Patel",
+			"role": "Data Analyst",
+			"department": "Data Science",
+			"baseSalary": 87000,
+			"bonus": 5000,
+			"location": "Boston, MA",
+			"employmentType": "Full-Time"
+		},
+		{
+			"employeeId": "E010",
+			"name": "Jason Miller",
+			"role": "Solution Architect",
+			"department": "Consulting",
+			"baseSalary": 125000,
+			"bonus": 15000,
+			"location": "Remote",
+			"employmentType": "Full-Time"
+		}
+	]
+}
